@@ -1,0 +1,15 @@
+======================================================================
+SAFETY SUMMARY
+Runtime Verification Safety Report
+======================================================================
+
+Total Interventions: 0
+Total Safety Events: 1
+
+INTERVENTION LOG
+----------------------------------------
+
+
+SAFETY EVENTS
+----------------------------------------
+  Step 1: [rule_violation] Rules violated at step 1: predictive_collision

@@ -1,0 +1,43 @@
+============================================================
+MISSION REPORT
+============================================================
+
+Mission Status:    SUCCESS
+Steps Taken:       6
+Total Reward:      115.0
+Target Reached:    Yes
+Final Position:    (8.54, 8.93)
+Duration:          0.0s
+
+Statistics:
+  mission_success: True
+  mission_failure_reason: 
+  total_steps: 6
+  total_reward: 115.000
+  avg_reward_per_step: 19.167
+  target_reached: True
+  steps_to_target: 6
+  final_distance_to_target: 0.463
+  total_verifications: 6
+  total_rejections: 0
+  rejection_ratio: 0.000
+  total_interventions: 0
+  intervention_rate: 0.000
+  escape_activations: 0
+  safety_compliance_score: 100.000
+  collision_avoidance_count: 0
+  min_debris_distance_achieved: 1.132
+  boundary_violation_count: 0
+  path_length: 10.000
+  path_efficiency: 1.131
+  avg_velocity: 1.902
+  max_velocity: 2.000
+  avg_verification_time_ms: 0.263
+  max_verification_time_ms: 0.455
+  replan_success_rate: 0.000
+  total_replans: 0
+  successful_replans: 0
+
+Milestones:
+  [Step 0] Mission Started
+  [Step 6] Mission SUCCESS

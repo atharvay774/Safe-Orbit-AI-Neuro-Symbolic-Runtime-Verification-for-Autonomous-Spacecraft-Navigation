@@ -1,0 +1,24 @@
+======================================================================
+NEURO-SYMBOLIC SPACECRAFT MISSION LOG
+======================================================================
+
+Step    1 | Pos=(2.00,2.00) | Vel=(1.00,1.00) | Action=[5]up_right | Verdict=APPROVED | Risk=0.000 | Debris=1.81 | Target=9.90 | Rwd=-1.0
+Step    2 | Pos=(2.89,3.79) | Vel=(0.89,1.79) | Action=[1]up | Verdict=APPROVED | Risk=0.000 | Debris=2.20 | Target=8.03 | Rwd=+6.0
+Step    3 | Pos=(4.02,5.44) | Vel=(1.12,1.65) | Action=[5]up_right | Verdict=APPROVED | Risk=0.000 | Debris=1.75 | Target=6.12 | Rwd=-1.0
+Step    4 | Pos=(5.27,7.00) | Vel=(1.25,1.56) | Action=[5]up_right | Verdict=APPROVED | Risk=0.000 | Debris=1.13 | Target=4.23 | Rwd=-1.0
+Step    5 | Pos=(6.59,8.51) | Vel=(1.32,1.50) | Action=[5]up_right | Verdict=APPROVED | Risk=0.000 | Debris=1.76 | Target=2.46 | Rwd=+6.0
+Step    6 | Pos=(8.54,8.93) | Vel=(1.95,0.42) | Action=[7]down_right | Verdict=APPROVED | Risk=0.000 | Debris=3.11 | Target=0.46 | Rwd=+106.0
+
+======================================================================
+EVENT SUMMARY
+======================================================================
+  total_events: 6
+  total_rejections: 0
+  total_approvals: 6
+  total_replans: 0
+  total_escape_activations: 0
+  total_collision_avoidances: 0
+  target_reached: False
+
+  Events by type:
+    action_approved: 6

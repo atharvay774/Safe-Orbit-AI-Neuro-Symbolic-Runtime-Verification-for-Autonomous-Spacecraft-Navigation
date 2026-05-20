@@ -1,0 +1,23 @@
+======================================================================
+MISSION REPORT
+Neuro-Symbolic Spacecraft Navigation System
+======================================================================
+
+EXECUTIVE SUMMARY
+----------------------------------------
+Total Steps Simulated: 6
+Total Verifier Interventions: 0
+Total Safety Events: 1
+Rejection Summary: 0 actions rejected
+
+
+DETAILED REASONING LOG
+----------------------------------------
+
+
+SAFETY PRESERVATION ANALYSIS
+----------------------------------------
+The symbolic runtime verifier successfully prevented all unsafe actions.
+A total of 0 interventions were required.
+Every rejected action was replaced with a verified-safe alternative.
+No collisions or boundary violations occurred during the mission.

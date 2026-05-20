@@ -1,0 +1,51 @@
+# Neuro-Symbolic Spacecraft Navigation - Environment Configuration
+
+world:
+  width: 10.0
+  height: 10.0
+  origin: [0.0, 0.0]
+
+physics:
+  dt: 1.0                         # Timestep duration
+  friction: 0.0                   # Friction coefficient (0 = frictionless space)
+  max_velocity: 2.0               # Max velocity magnitude
+  max_acceleration: 1.5           # Max acceleration magnitude
+  
+  # Action mapping (9 discrete actions)
+  # Each action maps to a velocity delta [dx, dy]
+  actions:
+    hover:  [0.0, 0.0]           # No thrust - maintain position
+    up:     [0.0, 1.0]           # Thrust upward
+    down:   [0.0, -1.0]          # Thrust downward
+    left:   [-1.0, 0.0]          # Thrust left
+    right:  [1.0, 0.0]           # Thrust right
+    up_right:    [1.0, 1.0]      # Thrust up-right
+    up_left:     [-1.0, 1.0]     # Thrust up-left
+    down_right:  [1.0, -1.0]     # Thrust down-right
+    down_left:   [-1.0, -1.0]    # Thrust down-left
+
+debris:
+  count: 5
+  min_speed: 0.1
+  max_speed: 0.5
+  boundary_behavior: "bounce"     # "bounce" or "wrap"
+  size: 0.3                       # Visual size of debris
+  
+  # Predefined debris configurations (used if positions not null)
+  predefined:
+    - position: [5.0, 5.0]
+      velocity: [0.2, -0.1]
+    - position: [3.0, 7.0]
+      velocity: [-0.1, 0.3]
+    - position: [7.0, 3.0]
+      velocity: [0.15, 0.2]
+    - position: [4.0, 2.0]
+      velocity: [-0.2, -0.15]
+    - position: [6.0, 8.0]
+      velocity: [0.1, -0.25]
+
+environment:
+  use_predefined_debris: true     # Use predefined debris positions
+  randomize_debris: false         # Randomize debris positions each episode
+  track_history: true             # Track position history for all objects
+  history_length: 200             # Max history length

@@ -1,0 +1,216 @@
+{
+  "mission_duration_s": 1.6773507595062256,
+  "total_steps": 6,
+  "records": [
+    {
+      "step": 1,
+      "position": [
+        2.0,
+        2.0
+      ],
+      "velocity": [
+        1.0,
+        1.0
+      ],
+      "proposed_action": 5,
+      "proposed_action_name": "up_right",
+      "predicted_position": [
+        2.0,
+        2.0
+      ],
+      "predicted_velocity": [
+        1.0,
+        1.0
+      ],
+      "verifier_verdict": "APPROVED",
+      "verifier_reason": "Action 'up_right' APPROVED. All safety constraints satisfied.",
+      "risk_score": 0.0,
+      "replanned": false,
+      "replanned_action": 5,
+      "replanned_action_name": "up_right",
+      "reward": -1.0,
+      "mission_status": "ACTIVE",
+      "escape_mode": false,
+      "intervention": false,
+      "min_debris_distance": 1.806239186818844,
+      "distance_to_target": 9.899494936611665
+    },
+    {
+      "step": 2,
+      "position": [
+        2.8944271909999157,
+        3.7888543819998315
+      ],
+      "velocity": [
+        0.8944271909999159,
+        1.7888543819998317
+      ],
+      "proposed_action": 1,
+      "proposed_action_name": "up",
+      "predicted_position": [
+        2.8944271909999157,
+        3.7888543819998315
+      ],
+      "predicted_velocity": [
+        0.8944271909999159,
+        1.7888543819998317
+      ],
+      "verifier_verdict": "APPROVED",
+      "verifier_reason": "Action 'up' APPROVED. All safety constraints satisfied.",
+      "risk_score": 0.0,
+      "replanned": false,
+      "replanned_action": 1,
+      "replanned_action_name": "up",
+      "reward": 6.0,
+      "mission_status": "ACTIVE",
+      "escape_mode": false,
+      "intervention": false,
+      "min_debris_distance": 2.204800584633487,
+      "distance_to_target": 8.027082781310003
+    },
+    {
+      "step": 3,
+      "position": [
+        4.018238323115367,
+        5.443257156215768
+      ],
+      "velocity": [
+        1.1238111321154507,
+        1.6544027742159373
+      ],
+      "proposed_action": 5,
+      "proposed_action_name": "up_right",
+      "predicted_position": [
+        4.018238323115367,
+        5.443257156215768
+      ],
+      "predicted_velocity": [
+        1.1238111321154507,
+        1.6544027742159373
+      ],
+      "verifier_verdict": "APPROVED",
+      "verifier_reason": "Action 'up_right' APPROVED. All safety constraints satisfied.",
+      "risk_score": 0.0,
+      "replanned": false,
+      "replanned_action": 5,
+      "replanned_action_name": "up_right",
+      "reward": -1.0,
+      "mission_status": "ACTIVE",
+      "escape_mode": false,
+      "intervention": false,
+      "min_debris_distance": 1.7476845260878286,
+      "distance_to_target": 6.1211411568503085
+    },
+    {
+      "step": 4,
+      "position": [
+        5.267732058726853,
+        7.004911857059605
+      ],
+      "velocity": [
+        1.2494937356114864,
+        1.5616547008438366
+      ],
+      "proposed_action": 5,
+      "proposed_action_name": "up_right",
+      "predicted_position": [
+        5.267732058726853,
+        7.004911857059605
+      ],
+      "predicted_velocity": [
+        1.2494937356114864,
+        1.5616547008438366
+      ],
+      "verifier_verdict": "APPROVED",
+      "verifier_reason": "Action 'up_right' APPROVED. All safety constraints satisfied.",
+      "risk_score": 0.0,
+      "replanned": false,
+      "replanned_action": 5,
+      "replanned_action_name": "up_right",
+      "reward": -1.0,
+      "mission_status": "ACTIVE",
+      "escape_mode": false,
+      "intervention": false,
+      "min_debris_distance": 1.1322785952117531,
+      "distance_to_target": 4.232044503966923
+    },
+    {
+      "step": 5,
+      "position": [
+        6.587412564706268,
+        8.50772367566429
+      ],
+      "velocity": [
+        1.3196805059794148,
+        1.5028118186046833
+      ],
+      "proposed_action": 5,
+      "proposed_action_name": "up_right",
+      "predicted_position": [
+        6.587412564706268,
+        8.50772367566429
+      ],
+      "predicted_velocity": [
+        1.3196805059794148,
+        1.5028118186046833
+      ],
+      "verifier_verdict": "APPROVED",
+      "verifier_reason": "Action 'up_right' APPROVED. All safety constraints satisfied.",
+      "risk_score": 0.0,
+      "replanned": false,
+      "replanned_action": 5,
+      "replanned_action_name": "up_right",
+      "reward": 6.0,
+      "mission_status": "ACTIVE",
+      "escape_mode": false,
+      "intervention": false,
+      "min_debris_distance": 1.7598958709137618,
+      "distance_to_target": 2.462298542508334
+    },
+    {
+      "step": 6,
+      "position": [
+        8.54202145402005,
+        8.931402905525207
+      ],
+      "velocity": [
+        1.9546088893137827,
+        0.42367922986091805
+      ],
+      "proposed_action": 7,
+      "proposed_action_name": "down_right",
+      "predicted_position": [
+        8.54202145402005,
+        8.931402905525207
+      ],
+      "predicted_velocity": [
+        1.9546088893137827,
+        0.42367922986091805
+      ],
+      "verifier_verdict": "APPROVED",
+      "verifier_reason": "Action 'down_right' APPROVED. All safety constraints satisfied.",
+      "risk_score": 0.0,
+      "replanned": false,
+      "replanned_action": 7,
+      "replanned_action_name": "down_right",
+      "reward": 106.0,
+      "mission_status": "TARGET REACHED",
+      "escape_mode": false,
+      "intervention": false,
+      "min_debris_distance": 3.1117788187579425,
+      "distance_to_target": 0.46308736751102675
+    }
+  ],
+  "event_summary": {
+    "total_events": 6,
+    "events_by_type": {
+      "action_approved": 6
+    },
+    "total_rejections": 0,
+    "total_approvals": 6,
+    "total_replans": 0,
+    "total_escape_activations": 0,
+    "total_collision_avoidances": 0,
+    "target_reached": false
+  }
+}

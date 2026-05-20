@@ -1,0 +1,44 @@
+============================================================
+MISSION STATISTICS REPORT
+============================================================
+
+Mission Outcome:
+----------------------------------------
+  Success: True
+  Reason: Target reached
+  Total Steps: 6
+  Target Reached: True
+
+Reward Statistics:
+----------------------------------------
+  Total Reward: 115.0000
+  Avg Reward Per Step: 19.1667
+
+Safety Statistics:
+----------------------------------------
+  Safety Compliance Score: 100.0000
+  Rejection Ratio: 0.0000
+  Intervention Rate: 0.0000
+  Collision Avoidance Count: 0
+  Min Debris Distance: 1.1323
+
+Trajectory Statistics:
+----------------------------------------
+  Path Length: 10.0000
+  Path Efficiency: 1.1314
+  Avg Velocity: 1.9024
+  Max Velocity: 2.0000
+
+Verifier Performance:
+----------------------------------------
+  Total Verifications: 6
+  Total Rejections: 0
+  Avg Verification Time Ms: 0.2633
+  Max Verification Time Ms: 0.4546
+
+Replanning Statistics:
+----------------------------------------
+  Total Replans: 0
+  Successful Replans: 0
+  Replan Success Rate: 0.0000
+  Escape Activations: 0

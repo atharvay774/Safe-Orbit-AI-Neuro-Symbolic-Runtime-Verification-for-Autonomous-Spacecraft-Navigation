@@ -1,0 +1,59 @@
+# Neuro-Symbolic Spacecraft Navigation - Simulation Configuration
+
+simulation:
+  world_size: [10.0, 10.0]      # World bounds [0, 10] x [0, 10]
+  max_steps: 200                  # Maximum simulation steps
+  timestep: 1.0                   # Physics timestep
+  seed: 42                        # Random seed for reproducibility
+
+spacecraft:
+  start_position: [1.0, 1.0]     # Initial spacecraft position
+  start_velocity: [0.0, 0.0]     # Initial spacecraft velocity
+  max_speed: 2.0                  # Maximum velocity magnitude
+  max_acceleration: 1.5           # Maximum acceleration magnitude
+  safety_radius: 1.0              # Minimum safe distance from debris
+  boundary_margin: 0.3            # Margin from world boundaries
+
+target:
+  position: [9.0, 9.0]           # Mission target position
+  tolerance: 0.5                  # Distance tolerance for target reached
+
+debris:
+  count: 5                        # Number of debris objects
+  speed_range: [0.1, 0.5]        # Debris speed range
+  boundary_behavior: "bounce"     # "bounce" or "wrap"
+  initial_positions: null         # null = random, or list of [x,y] positions
+
+rl_agent:
+  algorithm: "PPO"
+  policy: "MlpPolicy"
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 64
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  total_timesteps: 50000
+  model_path: "models/spacecraft_ppo.zip"
+
+reward:
+  target_reached: 100.0           # Reward for reaching target
+  collision: -100.0               # Penalty for collision
+  out_of_bounds: -50.0            # Penalty for going OOB
+  timestep_penalty: -1.0          # Per-step time penalty
+  closer_to_target: 5.0           # Reward for moving closer to target
+  closer_to_debris: -5.0          # Penalty for moving closer to debris
+  safety_margin_bonus: 2.0        # Bonus for maintaining safety margin
+
+visualization:
+  save_trajectory_plot: true
+  save_animation: true
+  save_heatmap: true
+  save_dashboard: true
+  animation_fps: 5
+  animation_dpi: 100
+  figure_size: [12, 10]
+  show_safety_radius: true
+  show_trajectory: true
+  show_intervention_markers: true

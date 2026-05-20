@@ -1,0 +1,47 @@
+============================================================
+PERFORMANCE ANALYSIS REPORT
+============================================================
+
+Step Timing:
+----------------------------------------
+  Avg Step Time Ms: 1.2265
+  Max Step Time Ms: 2.7851
+  Min Step Time Ms: 0.6164
+  P95 Step Time Ms: 2.3927
+  P99 Step Time Ms: 2.7066
+  Std Step Time Ms: 0.7346
+
+Verifier Overhead:
+----------------------------------------
+  Avg Verification Time Ms: 0.2633
+  Max Verification Time Ms: 0.4546
+  P95 Verification Time Ms: 0.4068
+  Verification Overhead Pct: 21.4694
+
+Replanning Efficiency:
+----------------------------------------
+  Total Replans: 0
+  Successful Replans: 0
+  Replan Success Rate: 0.0000
+  Replan Rate Per Step: 0.0000
+
+Safety Architecture:
+----------------------------------------
+  Intervention Rate: 0.0000
+  Rejection Ratio: 0.0000
+  Escape Activation Count: 0
+  Safety Compliance Score: 100.0000
+  Verifier Effectiveness: HIGH
+
+Real Time Capability:
+----------------------------------------
+  Avg Step Time Ms: 1.2265
+  Capable 10Hz: Yes
+  Capable 1Hz: Yes
+  Assessment: Real-time capable
+
+Bottleneck Analysis:
+----------------------------------------
+  Component: None
+    Issue: No significant bottlenecks detected
+    Recommendation: System operating within acceptable parameters

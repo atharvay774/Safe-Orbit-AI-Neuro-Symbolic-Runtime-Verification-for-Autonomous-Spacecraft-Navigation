@@ -1,0 +1,10 @@
+======================================================================
+INTERVENTION REPORT
+Runtime Verifier Intervention Analysis
+======================================================================
+
+Total Interventions: 0
+
+Rejections by Action Type:
+
+Replacements by Action Type:

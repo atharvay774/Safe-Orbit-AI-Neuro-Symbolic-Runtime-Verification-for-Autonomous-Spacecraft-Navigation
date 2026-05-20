@@ -1,0 +1,58 @@
+# Neuro-Symbolic Spacecraft Navigation - Safety Configuration
+
+verifier:
+  enabled: true
+  prediction_horizon: 5           # Steps to predict ahead
+  collision_threshold: 1.0        # Min distance to debris (same as safety_radius)
+  velocity_limit: 2.0             # Max allowed velocity magnitude
+  acceleration_limit: 1.5         # Max allowed acceleration magnitude
+  boundary_margin: 0.3            # Min distance from world edge
+  
+  # Trap detection
+  trap_detection:
+    enabled: true
+    history_window: 10            # Steps to look back for trap detection
+    position_revisit_threshold: 3 # Max times position can repeat
+    oscillation_threshold: 4      # Max direction changes in window
+  
+  # Escape mode
+  escape_mode:
+    enabled: true
+    consecutive_rejections_limit: 5  # Rejections before escape activation
+    escape_speed: 0.5             # Speed during escape maneuvers
+    escape_duration: 5            # Steps before resuming normal operation
+
+safety_rules:
+  collision_check:
+    enabled: true
+    description: "Reject action if predicted position is within safety radius of any debris"
+    
+  velocity_check:
+    enabled: true
+    description: "Reject action if predicted velocity exceeds maximum speed"
+    
+  acceleration_check:
+    enabled: true
+    description: "Reject action if acceleration exceeds maximum acceleration"
+    
+  boundary_check:
+    enabled: true
+    description: "Reject action if predicted position is outside world bounds with margin"
+    
+  momentum_check:
+    enabled: true
+    description: "Reject action if spacecraft has dangerous momentum toward boundary"
+    
+  trap_check:
+    enabled: true
+    description: "Activate escape mode if trapped in repeated unsafe states"
+
+replanner:
+  max_replan_attempts: 8          # Max alternative actions to try
+  hover_priority: true            # Hover is first fallback option
+  random_safe_search: true        # Try random safe actions if ordered search fails
+
+explanation:
+  verbose: true                   # Print detailed explanations
+  save_trace: true                # Save verifier trace to file
+  trace_format: "text"            # "text" or "json"

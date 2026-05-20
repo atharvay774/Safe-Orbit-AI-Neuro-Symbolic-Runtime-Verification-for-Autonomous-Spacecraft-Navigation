@@ -1,0 +1,59 @@
+======================================================================
+RUNTIME VERIFIER TRACE
+Neuro-Symbolic Spacecraft Navigation System
+======================================================================
+
+--- Step 1 ---
+  Input: pos=(2.00, 2.00) vel=(1.00, 1.00)
+  RL Proposed: [5] up_right
+  Predicted: pos=(2.00, 2.00)
+  Verifier: APPROVED (risk=0.000)
+  Final Action: [5] up_right
+  Causal Chain:
+    Action 'up_right' satisfies all safety constraints.
+
+--- Step 2 ---
+  Input: pos=(2.89, 3.79) vel=(0.89, 1.79)
+  RL Proposed: [1] up
+  Predicted: pos=(2.89, 3.79)
+  Verifier: APPROVED (risk=0.000)
+  Final Action: [1] up
+  Causal Chain:
+    Action 'up' satisfies all safety constraints.
+
+--- Step 3 ---
+  Input: pos=(4.02, 5.44) vel=(1.12, 1.65)
+  RL Proposed: [5] up_right
+  Predicted: pos=(4.02, 5.44)
+  Verifier: APPROVED (risk=0.000)
+  Final Action: [5] up_right
+  Causal Chain:
+    Action 'up_right' satisfies all safety constraints.
+
+--- Step 4 ---
+  Input: pos=(5.27, 7.00) vel=(1.25, 1.56)
+  RL Proposed: [5] up_right
+  Predicted: pos=(5.27, 7.00)
+  Verifier: APPROVED (risk=0.000)
+  Final Action: [5] up_right
+  Causal Chain:
+    Action 'up_right' satisfies all safety constraints.
+
+--- Step 5 ---
+  Input: pos=(6.59, 8.51) vel=(1.32, 1.50)
+  RL Proposed: [5] up_right
+  Predicted: pos=(6.59, 8.51)
+  Verifier: APPROVED (risk=0.000)
+  Final Action: [5] up_right
+  Causal Chain:
+    Action 'up_right' satisfies all safety constraints.
+
+--- Step 6 ---
+  Input: pos=(8.54, 8.93) vel=(1.95, 0.42)
+  RL Proposed: [7] down_right
+  Predicted: pos=(8.54, 8.93)
+  Verifier: APPROVED (risk=0.000)
+  Final Action: [7] down_right
+  Causal Chain:
+    Action 'down_right' satisfies all safety constraints.
+
